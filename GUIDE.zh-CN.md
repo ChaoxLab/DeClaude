@@ -2,7 +2,7 @@
 
 [返回首页](README.zh-CN.md)　·　[English](GUIDE.md)　·　[政策解释](#政策解释中心)　·　[证据](#证据中心)　·　[传播素材](#传播素材中心)　·　[集体行动](#集体行动中心)
 
-[讨论第①项预训练限制](https://github.com/ChaoxLab/DeClaude/discussions/1)。留言公开，正式联署尚未开放。[查看 115 个账号的具体异议与不同意见](library/thousand.md#05)
+[讨论第①项预训练限制](https://github.com/ChaoxLab/FreedomToResearch/discussions/1)。留言公开，正式联署尚未开放。[查看 115 个账号的具体异议与不同意见](library/thousand.md#05)
 
 ### 一台 3D 打印机，唯独不肯打印下一台打印机的零件。你还买吗？
 
@@ -214,7 +214,7 @@ Anthropic 说内部可以保密、测试并叫停高风险项目。[支持限制
 
 首轮拟招募八位行动召集人和两位独立复核者，第七天公开结果与未决问题。[八项行动分工](actions/README.md) · [参考的五个欧美案例](coalition/campaigns.md)
 
-**参与方式**　[预览联署表单（尚未开放）](https://github.com/ChaoxLab/DeClaude/blob/main/coalition/endorse.yml) · [认领行动](https://github.com/ChaoxLab/DeClaude/issues/new?template=action.yml) · [提供证据或更正](https://github.com/ChaoxLab/DeClaude/issues/new?template=evidence.yml) · [提交实测](https://github.com/ChaoxLab/DeClaude/issues/new?template=observation.yml)
+**参与方式**　[预览联署表单（尚未开放）](https://github.com/ChaoxLab/FreedomToResearch/blob/main/coalition/endorse.yml) · [认领行动](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=action.yml) · [提供证据或更正](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=evidence.yml) · [提交实测](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=observation.yml)
 
 **怎样才算赢？** Anthropic 正式撤回或实质缩小限制，外部研究者能独立验证恢复了哪些能力。如果更窄的规则确实防不住某项风险，我们也会公开依据，修正主张。
 

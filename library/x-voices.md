@@ -1,6 +1,6 @@
 # 谁能证明一家 AI 公司错了？ · Who gets to prove a lab wrong?
 
-[中文首页](../README.zh-CN.md) · [English](../README.md) · [公开信 / Letter](../letters/01-anthropic.md) · [证据库 / Library](README.md) · [更正 / Corrections](https://github.com/ChaoxLab/DeClaude/issues/new?template=evidence.yml)
+[中文首页](../README.zh-CN.md) · [English](../README.md) · [公开信 / Letter](../letters/01-anthropic.md) · [证据库 / Library](README.md) · [更正 / Corrections](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=evidence.yml)
 
 **2026-12-20 UTC**　从 [Sam McCandlish 的公告帖](https://x.com/Sam_McCandlish/status/2134118897267728668)、直接回复、引用帖、X 的中英文检索和 [Tejas Kumar 整理的讨论](https://tej.as/blog/who-controls-ai)追到原文。重点看 12 月 18 日公告之后的争论，并回查 11 月的澄清。下文按 UTC 标日期，美国西海岸 18 日晚的帖显示为 19 日。部分链接需要登录 X。
 

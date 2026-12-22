@@ -83,4 +83,4 @@ Who measures how much legitimate research a perfectly enforced rule would still 
 
 [Preview option E / 预览选项 E，联署尚未开放](endorse.yml)
 
-[**Endorse the entire letter or change an earlier selection / 联署全文或变更已有选择**](https://github.com/ChaoxLab/DeClaude/blob/main/coalition/endorse.yml) · [How changes count / 增签与撤回示例](counting.md)
+[**Endorse the entire letter or change an earlier selection / 联署全文或变更已有选择**](https://github.com/ChaoxLab/FreedomToResearch/blob/main/coalition/endorse.yml) · [How changes count / 增签与撤回示例](counting.md)

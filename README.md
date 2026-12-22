@@ -1,8 +1,10 @@
-# #DeClaude
+# Freedom to Research
 
 **Defend the freedom to research. Oppose restrictions that stifle competition in the name of safety.**
 
-An independent initiative by Freedom to Research · [简体中文](README.zh-CN.md)
+An independent initiative founded by [Wu Chao](FOUNDER.md) · [简体中文](README.zh-CN.md) · [Join the discussion](#make-your-voice-heard)
+
+## #DeClaude — Our First Campaign
 
 To Anthropic, a better AI than Claude may look like a threat.<br>**To humanity, that’s progress.**
 
@@ -173,7 +175,7 @@ If you stopped using Claude tomorrow, which step would stop your work? Start the
 
 **You can depend on Claude tomorrow and challenge this policy today.**
 
-> **[Choose a position or leave a comment →](https://github.com/ChaoxLab/DeClaude/discussions/1)**
+> **[Choose a position or leave a comment →](https://github.com/ChaoxLab/FreedomToResearch/discussions/1)**
 >
 > For ①, the pretraining restriction, use **Add a comment** to choose one option. **A** Limit by specific risk. **B** Keep the current rule. **C** Undecided.
 >
@@ -193,8 +195,8 @@ What risk went up when the badge came off?
 Publish the criteria. Let others apply.
 
 
-#DeClaude · Freedom to Research
-https://github.com/ChaoxLab/DeClaude
+Freedom to Research · #DeClaude
+https://github.com/ChaoxLab/FreedomToResearch
 ```
 
 **Reply**
@@ -205,8 +207,8 @@ which part of your work would stop?
 Already switched? Can you share
 the steps that worked for you?
 
-#DeClaude · Freedom to Research
-https://github.com/ChaoxLab/DeClaude
+Freedom to Research · #DeClaude
+https://github.com/ChaoxLab/FreedomToResearch
 ```
 
 ## What counts as a win?

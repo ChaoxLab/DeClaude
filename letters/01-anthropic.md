@@ -75,7 +75,7 @@ Please answer each item in writing before rollout. Give a date for unresolved it
 
 ---
 
-**[Preview the form / 联署表单预览](https://github.com/ChaoxLab/DeClaude/blob/main/coalition/endorse.yml)** · [Verification rules / 核验规则](../coalition/counting.md)
+**[Preview the form / 联署表单预览](https://github.com/ChaoxLab/FreedomToResearch/blob/main/coalition/endorse.yml)** · [Verification rules / 核验规则](../coalition/counting.md)
 
 Signing opens only after approval. Use FTR-01-v3. Checking all five items alone does not endorse the full text. Substantive changes require renewed consent. No organization is listed without verifiable authority.
 

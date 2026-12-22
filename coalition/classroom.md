@@ -36,7 +36,7 @@ A full answer distinguishes encoding length from comprehension and offers two di
 
 **交付样例 · Example of a contribution**　只需提供课程原文、学期与相关段落，以及一条待答问题。即使没有订阅也能参与。用自己的有权公开的例子，不提交学生信息、成绩、私有代码或受评作业答案。A public link, term, relevant rule and a question are enough. Omit student data and assessed work.
 
-[补一条课程材料 / Add a course](https://github.com/ChaoxLab/DeClaude/issues/new?template=evidence.yml) · [提交一次观察 / Report a run](https://github.com/ChaoxLab/DeClaude/issues/new?template=observation.yml) · [认领一次复核 / Take a review](https://github.com/ChaoxLab/DeClaude/issues/new?template=action.yml)
+[补一条课程材料 / Add a course](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=evidence.yml) · [提交一次观察 / Report a run](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=observation.yml) · [认领一次复核 / Take a review](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=action.yml)
 
 **如果直答且答对，公布成功。如果切换后答对，分别记下两件事。** 若答错或拒绝，记录观察，原因留待核实。单次读图或概念问答无法说明整项政策合理与否。能读懂账单，和能研究怎样改进分词器，依然是[两项不同的任务](../letters/01-anthropic.md)。
 

@@ -34,10 +34,10 @@ Withdraw the default block across all model sizes and replace it with specific, 
 
 | I can… / 我愿意 | Where to start / 入口 | How it counts / 怎样记录 |
 | --- | --- | --- |
-| [Choose demands / 分项联署](sign.md) | [Preview only / 联署表单预览](https://github.com/ChaoxLab/DeClaude/blob/main/coalition/endorse.yml) | Personal or authorized organizational support / 个人与机构分列 |
-| Organize one action / 召集一组 | [Choose 01–08 / 选组并写交付日期](https://github.com/ChaoxLab/DeClaude/issues/new?template=action.yml) | State “organizer” in the offer and link one deliverable / 说明愿意召集、能交什么 |
-| Review a claim / 独立复核 | [Take a review / 认领复核](https://github.com/ChaoxLab/DeClaude/issues/new?template=action.yml) | Name a claim and disclose relevant ties / 指定要核查的材料，披露相关利益关系 |
-| Contribute a case or source / 带来事实 | [Source / 资料](https://github.com/ChaoxLab/DeClaude/issues/new?template=evidence.yml) · [Test / 实测](https://github.com/ChaoxLab/DeClaude/issues/new?template=observation.yml) | Evidence only, no implied signature / 供核验，绝不自动计入支持者 |
+| [Choose demands / 分项联署](sign.md) | [Preview only / 联署表单预览](https://github.com/ChaoxLab/FreedomToResearch/blob/main/coalition/endorse.yml) | Personal or authorized organizational support / 个人与机构分列 |
+| Organize one action / 召集一组 | [Choose 01–08 / 选组并写交付日期](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=action.yml) | State “organizer” in the offer and link one deliverable / 说明愿意召集、能交什么 |
+| Review a claim / 独立复核 | [Take a review / 认领复核](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=action.yml) | Name a claim and disclose relevant ties / 指定要核查的材料，披露相关利益关系 |
+| Contribute a case or source / 带来事实 | [Source / 资料](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=evidence.yml) · [Test / 实测](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=observation.yml) | Evidence only, no implied signature / 供核验，绝不自动计入支持者 |
 
 ## Invite one person · 邀请一位能补上缺口的人
 

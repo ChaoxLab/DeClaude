@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         **Preview only · Endorsements closed / 仅供预览 · 联署尚未开放**
-        Read [FTR-01-v3](https://github.com/ChaoxLab/DeClaude/blob/main/letters/01-anthropic.md) first. After launch use a new issue for each change. Your handle and issue will be public and may remain visible after withdrawal. No contact details, private documents or credentials.
+        Read [FTR-01-v3](https://github.com/ChaoxLab/FreedomToResearch/blob/main/letters/01-anthropic.md) first. After launch use a new issue for each change. Your handle and issue will be public and may remain visible after withdrawal. No contact details, private documents or credentials.
         请先读公开信。开放后每次变更另发一帖。账号和帖子会公开，撤回后历史记录可能保留。请勿上传联系方式、私密文件或凭据。
   - type: input
     id: reference

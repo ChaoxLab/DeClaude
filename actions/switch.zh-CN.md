@@ -32,7 +32,7 @@
 
 只有方案时标为**待测**。附上可重复步骤和实际结果后，标为**本人跑通**。另一个人从空白配置独立完成相同任务后，才标为**他人复现**。若失败，保留失败的步骤、版本和差异。某个示例通过，只说明该示例在记录的条件下可用。
 
-进入[公开讨论页](https://github.com/ChaoxLab/DeClaude/discussions/1)，用 **Add a comment** 留一份脱敏记录。请勿附上密钥、私有代码、客户数据或完整对话。
+进入[公开讨论页](https://github.com/ChaoxLab/FreedomToResearch/discussions/1)，用 **Add a comment** 留一份脱敏记录。请勿附上密钥、私有代码、客户数据或完整对话。
 
 ## 个人订阅
 

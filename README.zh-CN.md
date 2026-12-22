@@ -1,8 +1,10 @@
-# #DeClaude
+# Freedom to Research · 研究自由
 
 **捍卫研究自由。反对以安全之名打压竞争。**
 
-Freedom to Research 独立倡议 · [English](README.md)
+由[吴超](FOUNDER.zh-CN.md)发起的独立倡议 · [English](README.md) · [参与讨论](#发出你的声音)
+
+## 第一场行动 · #DeClaude
 
 对 Anthropic 来说，别人做出比 Claude 更好的 AI，可能是一种威胁。<br>**对人类来说，那恰恰是进步。**
 
@@ -173,7 +175,7 @@ Epic Games 创始人 **[Tim Sweeney](https://x.com/TimSweeneyEpic/status/2134425
 
 **哪怕你明天还得用 Claude，今天也有权站出来反对。**
 
-> **[选择立场或留言 →](https://github.com/ChaoxLab/DeClaude/discussions/1)**
+> **[选择立场或留言 →](https://github.com/ChaoxLab/FreedomToResearch/discussions/1)**
 >
 > 关于①预训练研究限制，请在 **Add a comment** 里选一项留言。**A** 按具体风险限制，**B** 保留原方案，**C** 还没决定。
 >
@@ -192,8 +194,8 @@ Anthropic 有权争第一。人类没有义务帮它保住第一。
 请公开标准，让外部团队也能申请。
 
 
-#DeClaude · Freedom to Research
-https://github.com/ChaoxLab/DeClaude
+Freedom to Research · #DeClaude
+https://github.com/ChaoxLab/FreedomToResearch
 ```
 
 **跟帖**
@@ -205,8 +207,8 @@ https://github.com/ChaoxLab/DeClaude
 已经换过工具的人，能不能把方法
 留给下一个人？
 
-#DeClaude · Freedom to Research
-https://github.com/ChaoxLab/DeClaude
+Freedom to Research · #DeClaude
+https://github.com/ChaoxLab/FreedomToResearch
 ```
 
 ## 怎样才算赢？

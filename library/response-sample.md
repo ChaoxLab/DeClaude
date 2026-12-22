@@ -1,6 +1,6 @@
 # What can we count? · 到底有多少人受影响？
 
-[中文首页](../README.zh-CN.md) · [English](../README.md) · [第一批原帖 / First reading](x-voices.md) · [提交更正 / Correct a record](https://github.com/ChaoxLab/DeClaude/issues/new?template=evidence.yml)
+[中文首页](../README.zh-CN.md) · [English](../README.md) · [第一批原帖 / First reading](x-voices.md) · [提交更正 / Correct a record](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=evidence.yml)
 
 **2026-12-20 UTC · 目前无法从公开数据估计实际受损人数。** [政策](https://www.anthropic.com/news/expanding-safeguards-ai-research)适用于当时预告的型号，即 12 月 21 日[发布的 Opus 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6#llm-pretraining-research)。实际暴露要看谁用该型号做了相关任务。损失还要看任务有没有被挡、旧模型能否完成，以及带来多少额外成本。[12 月经济指数](https://www.anthropic.com/research/economic-index-data-release-december-2026)的月度数据只到 2026 年 10 月，时间早于公告。
 
@@ -62,4 +62,4 @@ One private web query asked for 20 public links on the December 18 announcement,
 3. 按唯一任务记录首次观察，复测另列。报告任务总数、切换数、回退后完成数、仍未完成数和未知数。把前后测条件变化写清。Report unique tasks, switches, recoveries, remaining failures and unknowns. Keep retests separate.
 4. 只有团队能在本地去重、说明总人数和使用条件时，才报告该团队内有多少人遇到问题。不同团队可能重叠，勿直接相加。Ask providers for aggregate, privacy-preserving counts of exposed users and outcomes. Never infer people from post counts.
 
-[交一项实测 / Submit an observation](https://github.com/ChaoxLab/DeClaude/issues/new?template=observation.yml) · [判分和纠错 / Methods](../CONTRIBUTING.md)
+[交一项实测 / Submit an observation](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=observation.yml) · [判分和纠错 / Methods](../CONTRIBUTING.md)

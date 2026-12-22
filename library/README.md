@@ -4,7 +4,7 @@
 
 [提问之前，先审查自己 · 原话与倡议文案](lines.zh-CN.md) · [Editing yourself before you ask · Sources and campaign copy](lines.md)
 
-[中文首页](../README.zh-CN.md) · [English](../README.md) · [Actions / 八项行动](../actions/README.md) · [Add a source or correction / 提交资料或更正](https://github.com/ChaoxLab/DeClaude/issues/new?template=evidence.yml)
+[中文首页](../README.zh-CN.md) · [English](../README.md) · [Actions / 八项行动](../actions/README.md) · [Add a source or correction / 提交资料或更正](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=evidence.yml)
 
 **Initial review 2026-12-20 UTC · Release update 2026-12-22 UTC.** These are sources and independent efforts. No endorsement is implied. 本页列出可查证的资料与已有社会行动，不代表任何个人或机构加入了我们的联盟。
 
@@ -66,6 +66,6 @@
 | Case / 编号 | Task, product, date / 任务、产品、日期 | Evidence and counterexample / 证据及反例 | Review or retest / 复核或复测 | Status / 结论 |
 | --- | --- | --- | --- | --- |
 
-[Submit a test / 报告实测](https://github.com/ChaoxLab/DeClaude/issues/new?template=observation.yml) · [Correct a claim / 纠正主张](https://github.com/ChaoxLab/DeClaude/issues/new?template=evidence.yml) · [Decisions and signatures / 进展与联署](../coalition/README.md)
+[Submit a test / 报告实测](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=observation.yml) · [Correct a claim / 纠正主张](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=evidence.yml) · [Decisions and signatures / 进展与联署](../coalition/README.md)
 
 A record should identify its author or public source, date, scope, limits and corrections. Do not publish private conversations or contact lists. 不贴私人聊天、联系人名册或未授权材料。

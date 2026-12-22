@@ -32,7 +32,7 @@ For a request, the first three lines are enough. **Illustration only, untested.*
 
 Label an idea **Untested**. Add repeatable steps and a successful result to mark it **Worked for me**. Use **Independently reproduced** only after someone else completes the same task from a clean setup. Keep failures, versions and differences visible. A passing example establishes only what worked under the stated conditions.
 
-In the [public discussion](https://github.com/ChaoxLab/DeClaude/discussions/1), use **Add a comment** there to share a redacted report. Omit keys, private code, customer data and full conversations.
+In the [public discussion](https://github.com/ChaoxLab/FreedomToResearch/discussions/1), use **Add a comment** there to share a redacted report. Omit keys, private code, customer data and full conversations.
 
 ## Personal subscriptions
 

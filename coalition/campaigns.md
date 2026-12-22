@@ -60,4 +60,4 @@ A US research exemption failed because the cited barrier arose from platform con
 
 Start with a real task. Ask what would change the participant’s view, agree on one small reciprocal commitment and set a return date. Ask separately for permission to identify the participant. People can decline or contribute without signing.
 
-[带来一份公开材料 / Contribute a public example](https://github.com/ChaoxLab/DeClaude/issues/new?template=evidence.yml) · [认领一次复核 / Review](../actions/README.md#04)
+[带来一份公开材料 / Contribute a public example](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=evidence.yml) · [认领一次复核 / Review](../actions/README.md#04)

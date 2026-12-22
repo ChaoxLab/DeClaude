@@ -2,7 +2,7 @@
 
 [Home](README.md) · [简体中文](GUIDE.zh-CN.md) · [Policy](#policy-center) · [Evidence](#evidence-center) · [Media](#media-center) · [Collective action](#collective-action-center)
 
-[Discuss item ①, pretraining](https://github.com/ChaoxLab/DeClaude/discussions/1). Comments are public. Formal endorsements remain closed. [Read objections from 115 accounts and the case for the policy](library/thousand.md#05)
+[Discuss item ①, pretraining](https://github.com/ChaoxLab/FreedomToResearch/discussions/1). Comments are public. Formal endorsements remain closed. [Read objections from 115 accounts and the case for the policy](library/thousand.md#05)
 
 ### Would you buy a 3D printer that refused to print parts for another 3D printer?
 
@@ -214,7 +214,7 @@ The collection draws on 79 selected posts. Read the caution in each row before c
 
 We plan to recruit eight organizers and two independent reviewers and report results and open questions on day seven. [Eight roles](actions/README.md) · [Five US and European precedents](coalition/campaigns.md)
 
-**Ways to participate** · [Preview the endorsement form (closed)](https://github.com/ChaoxLab/DeClaude/blob/main/coalition/endorse.yml) · [Claim a task](https://github.com/ChaoxLab/DeClaude/issues/new?template=action.yml) · [Submit evidence or a correction](https://github.com/ChaoxLab/DeClaude/issues/new?template=evidence.yml) · [Report a test](https://github.com/ChaoxLab/DeClaude/issues/new?template=observation.yml)
+**Ways to participate** · [Preview the endorsement form (closed)](https://github.com/ChaoxLab/FreedomToResearch/blob/main/coalition/endorse.yml) · [Claim a task](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=action.yml) · [Submit evidence or a correction](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=evidence.yml) · [Report a test](https://github.com/ChaoxLab/FreedomToResearch/issues/new?template=observation.yml)
 
 **What would count as a win?** Anthropic formally withdraws or substantially narrows the restriction, and outside researchers can independently verify what they can do again. If narrower rules leave a particular risk unaddressed, we’ll publish that evidence and revise our position.
 
