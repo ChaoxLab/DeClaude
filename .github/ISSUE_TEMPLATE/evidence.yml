@@ -1,0 +1,43 @@
+name: Evidence / 证据与更正
+description: Add a source, completed action, counterexample or correction / 提交资料、已完成行动、反证或更正
+title: "[Evidence] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Add a brief claim to the title. Use **Model check** for a single test.
+        Share only public sources or a safe way to verify a past event. Omit private chats, invoices, negotiated prices, unpublished data and future buying plans.
+        标题概括事实。单次实测请选「提交实测」。只提供公开来源或已发生事项的核验办法。不要贴私聊、账单、议价信息、未公开资料或未来采购计划。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What are you adding? / 材料类型
+      options:
+        - Public task or course rule / 公开任务或课规
+        - Source or policy update / 资料或政策更新
+        - Completed action / 已完成行动
+        - Counterexample / 反证
+        - Correction / 更正
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Which task, claim or correction? / 哪项任务、事实或更正？
+      description: Include the date or term. For a task, describe the step that needs help and what counts as success. For corrections, identify the passage and suggest a replacement. / 写日期或学期。任务请注明哪一步需要帮助，怎样算完成。更正请指出原文和建议改法。
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: How can someone check this? / 如何核实？
+      description: Link to public evidence or describe a reproducible check. Mark unverified personal reports explicitly. / 给出公开证据链接或可复核步骤。仅有个人自述请明确标注。
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Permission / 授权
+      options:
+        - label: I may share this information publicly and agree to a public summary. / 我有权公开所填信息并同意公开汇总。
+          required: true

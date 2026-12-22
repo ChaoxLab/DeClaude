@@ -1,0 +1,68 @@
+name: Open letter / 分项联署或撤回
+description: Choose demands, endorse the full letter or withdraw / 选择诉求、联署全文或撤回
+title: "[Letter] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Preview only · Endorsements closed / 仅供预览 · 联署尚未开放**
+        Read [FTR-01-v3](https://github.com/ChaoxLab/DeClaude/blob/main/letters/01-anthropic.md) first. After launch use a new issue for each change. Your handle and issue will be public and may remain visible after withdrawal. No contact details, private documents or credentials.
+        请先读公开信。开放后每次变更另发一帖。账号和帖子会公开，撤回后历史记录可能保留。请勿上传联系方式、私密文件或凭据。
+  - type: input
+    id: reference
+    attributes:
+      label: Letter version / 公开信版本
+      description: Enter FTR-01-v3 / 请填 FTR-01-v3
+      placeholder: FTR-01-v3
+    validations:
+      required: true
+  - type: dropdown
+    id: signer
+    attributes:
+      label: Signing as / 署名身份
+      options:
+        - PERSONAL · Myself / 个人
+        - ORG · Authorized representative / 机构授权代表
+    validations:
+      required: true
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request / 本次操作
+      description: Only FULL endorses the entire text. Selecting all five separately covers the demands alone. / 唯有 FULL 表示赞成全文。分项全选只支持五项诉求。
+      options:
+        - ADD · Support selected demands / 增签所选诉求
+        - FULL · Endorse the whole letter including A–E / 联署全文并支持五项
+        - REMOVE · Withdraw selected demands and end FULL / 撤回所选诉求并取消全文背书
+        - UNFULL · End FULL only and keep all five demands / 仅撤回全文背书，保留五项
+        - CLEAR · Withdraw all support / 撤回全部
+    validations:
+      required: true
+  - type: checkboxes
+    id: demands
+    attributes:
+      label: Demands / 诉求
+      description: For ADD or REMOVE choose one or more. Other demands stay unchanged. For all other requests leave these boxes empty. / 增签或分项撤回可多选，未选诉求不变。其他操作请全部留空。
+      options:
+        - label: A · Withdraw the default block at every model scale / 撤回覆盖所有模型规模的默认拦截
+        - label: B · Protect teaching and independent verification / 保障教学与独立复核
+        - label: C · Disclose capabilities and billing / 披露能力与计费
+        - label: D · Give individuals an appeal and a remedy / 允许个人申诉和纠错
+        - label: E · Commission an independent evaluation / 开展独立评估
+  - type: input
+    id: original
+    attributes:
+      label: Prior issue / 此前联署帖
+      description: "For REMOVE, UNFULL or CLEAR give an earlier approved signing issue for this account or organization, e.g. #123. Otherwise leave blank. / 三种撤回都要填本账号或本机构已核实的联署帖编号，如 #123。其他操作留空。"
+  - type: input
+    id: organization
+    attributes:
+      label: Organization only / 仅机构填写
+      description: Public name and official HTTPS link confirming this specific request, including withdrawals. / 机构公开名称和确认本次操作的官方 HTTPS 链接，撤回也需提供。
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Consent / 确认
+      options:
+        - label: I have authority and consent to listing my handle or organization for the support selected, or to the requested withdrawal. / 我有权提出本次请求，同意按所选范围公开个人账号或机构名，或按所选范围撤回。
+          required: true

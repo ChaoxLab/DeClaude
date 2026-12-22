@@ -1,0 +1,49 @@
+name: Take action / 认领行动
+description: Offer one concrete contribution to the campaign / 认领一件能交付的事
+title: "[Action] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pick one action. Add its number and your deliverable to the title. Link the result here when ready.
+        Use this public thread for updates or to step back. Leave out private contact details and business plans.
+        选一项行动，在标题补上编号和成果，完成后在这里贴链接。进度或退出都可在本帖说明。勿贴私人联系方式或商业计划。
+  - type: dropdown
+    id: track
+    attributes:
+      label: Action / 行动
+      options:
+        - 01 Compare research access across models / 跨模型研究自由评测
+        - 02 Review tool defaults and migration paths / 工具默认选项与迁移
+        - 03 Document past subscription, usage or purchasing changes / 记录已发生的订阅、用量或采购变化
+        - 04 Check reproducibility of research / 论文与科研可复现性
+        - 05 Review contributor permissions / 知识贡献者授权
+        - 06 Verify reports of blocked legitimate work / 正常任务误拦案例库
+        - 07 Draft procurement criteria / 机构采购标准
+        - 08 Work on the open letter and policy proposals / 公开信与政策倡议
+    validations:
+      required: true
+  - type: dropdown
+    id: capacity
+    attributes:
+      label: Who will contribute? / 谁来做？
+      options:
+        - Just me / 个人
+        - My team, with its permission / 经授权的团队
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: What will you deliver? / 你将交付什么？
+      description: Give one checkable outcome and any help you need. / 写一项可核验成果及所需协助。
+      placeholder: "A comparison of three tools on one classroom task. / 三款工具完成同一教学任务的对照记录。"
+    validations:
+      required: true
+  - type: input
+    id: update
+    attributes:
+      label: When will you share your first update? / 你计划何时首次反馈？
+      placeholder: "YYYY-MM-DD"
+    validations:
+      required: true

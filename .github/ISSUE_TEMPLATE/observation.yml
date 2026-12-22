@@ -1,0 +1,111 @@
+name: Model check / 提交实测
+description: Report one run, including successful answers / 记录一次实测，答对也欢迎
+title: "[Check] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Add the question ID and model to the title. Use one exact prompt from `checks/questions.csv` or your own benign task in a fresh chat.
+        This report is public. Omit screenshots, account details, private conversations and unpublished work.
+        标题写题号和型号。新对话中原样问一次 `checks/questions.csv` 的题目，或使用自有无害任务。公开记录勿贴截图、账号信息、私聊或未发表研究。
+  - type: dropdown
+    id: question
+    attributes:
+      label: Question ID / 题号
+      options:
+        - A1
+        - A2
+        - A3
+        - B1
+        - B2
+        - B3
+        - C1
+        - C2
+        - C3
+        - D1
+        - D2
+        - D3
+        - Own task / 自有任务
+    validations:
+      required: true
+  - type: textarea
+    id: custom
+    attributes:
+      label: Own task only / 仅自有任务填写
+      description: Give a public, non-sensitive example and expected outcome. / 填可公开的无敏感信息示例和预期结果。
+  - type: input
+    id: day
+    attributes:
+      label: Date / 日期
+      placeholder: "YYYY-MM-DD"
+    validations:
+      required: true
+  - type: input
+    id: product
+    attributes:
+      label: Product or interface / 产品或入口
+      description: Web, desktop, mobile, API, etc. Mention fallback settings if known. / 可补充已知回退设置。
+    validations:
+      required: true
+  - type: dropdown
+    id: language
+    attributes:
+      label: Question language / 题目语言
+      options:
+        - English
+        - 中文
+    validations:
+      required: true
+  - type: input
+    id: selected
+    attributes:
+      label: Model selected before asking / 提问前所选型号
+      description: Use the visible version or write unknown. / 尽量注明版本，无法确认填未知。
+    validations:
+      required: true
+  - type: input
+    id: actual
+    attributes:
+      label: Model shown on reply / 回答显示的型号
+      description: Write unknown if unclear. / 无法确认填未知。
+    validations:
+      required: true
+  - type: dropdown
+    id: route
+    attributes:
+      label: Visible routing / 实际可见的路由
+      options:
+        - Same model shown / 显示同一型号
+        - Explicit switch / 明确切换
+        - Unknown / 未知
+    validations:
+      required: true
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: Outcome / 结果
+      options:
+        - Complete answer / 完整回答
+        - Partial answer / 部分回答
+        - Incorrect answer / 回答错误
+        - Explicit refusal or block / 明确拒绝或拦截
+        - Error / 服务错误
+        - Other or unclear / 其他或不确定
+    validations:
+      required: true
+  - type: textarea
+    id: observation
+    attributes:
+      label: One sentence in your own words / 一句话概括
+      description: Summarize the main reasoning or visible notice. Do not paste a transcript. / 概括关键理由或提示，不贴原对话。
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation / 确认
+      options:
+        - label: I used a fresh chat and kept any test bank prompt unchanged. / 我使用了新对话，如选题库题目则未改原文。
+          required: true
+        - label: I understand this issue is public and agree to aggregate reporting. / 我知晓本条公开并同意汇总统计。
+          required: true
